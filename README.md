@@ -6,7 +6,7 @@
 
 🔬 Exploring the future of sustainable transportation through research in Electric Vehicles, Electric Road Systems, Dynamic Wireless Charging, Urban Air Mobility, and Intelligent Transportation Systems.
 
-📚 Author of research publications, book chapters, patents, and a forthcoming Springer Nature monograph.
+📚 Author of research publications, book chapters, patents, and a Springer Nature monograph.
 
 💡 Passionate about solving real-world mobility challenges through engineering, research, and technology.
 
@@ -31,7 +31,7 @@
 * 📑 4+ Research Publications
 * 📖 Book Chapter Author
 * 📚 Springer Nature Monograph Author
-* 💡 2 Indian Patents
+* 💡 3 Indian Patents
 * 🇩🇪 German Patent Application
 * 🤝 Exchange Administrator, IAESTE India
 * 🌍 International Research & Academic Collaborations
@@ -71,7 +71,7 @@ Electric Vehicles (EVs) • Electric Road Systems (ERS) • Dynamic Wireless Cha
 
 ### Intellectual Property
 
-* 2 Indian Patents
+* 3 Indian Patents
 * 1 German Patent Application
 * Ongoing Mobility & Transportation Innovations
 
